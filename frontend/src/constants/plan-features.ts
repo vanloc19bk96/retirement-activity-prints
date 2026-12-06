@@ -1,5 +1,5 @@
 export const STARTER_PLAN_FEATURES = [
-  '30 retirement games from the 64-game library, spanning all 7 categories',
+  '31 retirement games from the 64-game library, spanning all 7 categories',
   'Automatic answer pages and "Game N" titles',
   'Fresh AI-written retirement content on 13 included games',
   '60+ ready-made retirement themes',

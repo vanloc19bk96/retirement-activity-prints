@@ -24,13 +24,14 @@ export const STARTER_STUDIO_TEMPLATE_KEYS: readonly string[] = [
   'retirement-anagram',
   'missing-vowels',
 
-  // Logic (8)
+  // Logic (9)
   'sudoku',
   'wordoku',
   'picture-logic',
   'happy-campers',
   'island-hopping',
   'cruise-fleet',
+  'train-tracks',
   'skyline-tour',
   'sun-and-moon',
 

@@ -12,9 +12,9 @@ const STARTER_TEMPLATES = STUDIO_TEMPLATES.filter((t) =>
 )
 
 describe('starter studio template selection', () => {
-  it('unlocks exactly 30 templates', () => {
-    expect(STARTER_STUDIO_TEMPLATE_COUNT).toBe(30)
-    expect(STARTER_TEMPLATES).toHaveLength(30)
+  it('unlocks exactly 31 templates', () => {
+    expect(STARTER_STUDIO_TEMPLATE_COUNT).toBe(31)
+    expect(STARTER_TEMPLATES).toHaveLength(31)
   })
 
   it('has no duplicate or unknown keys', () => {

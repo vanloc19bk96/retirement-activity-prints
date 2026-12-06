@@ -41,7 +41,7 @@ const PLAN_CONFIG: Record<
 > = {
   starter: {
     title: 'Starter',
-    subtitle: 'Build complete, print-ready retirement books from 30 games.',
+    subtitle: 'Build complete, print-ready retirement books from 31 games.',
     features: STARTER_PLAN_FEATURES,
   },
   standard: {
